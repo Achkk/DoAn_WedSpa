@@ -10,10 +10,13 @@
   justify-content: space-between;
   margin-bottom: 40px;
   position: relative;
-  background-color: var(--bg-card);
+  z-index: 1;
+  background-color: var(--bg-surface-glass);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   padding: 24px 30px;
   border-radius: var(--radius-lg);
-  border: 1px solid var(--border-color);
+  border: 1px solid rgba(74, 48, 32, 0.16);
   box-shadow: var(--shadow-sm);
 }
 
@@ -30,7 +33,7 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background-color: #f1f5f9;
+  background-color: var(--bg-raised);
   color: var(--text-muted);
   font-weight: 700;
   font-size: 15px;
@@ -42,9 +45,8 @@
 }
 
 .step-item.is-active .step-circle {
-  background: var(--primary-gradient);
+  background-color: var(--primary);
   color: #ffffff;
-  box-shadow: 0 4px 14px rgba(139, 92, 246, 0.35);
 }
 
 .step-item.is-completed .step-circle {
@@ -92,9 +94,13 @@
 }
 
 .booking-panel {
-  background-color: var(--bg-card);
+  position: relative;
+  z-index: 1;
+  background-color: var(--bg-surface-glass);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   border-radius: var(--radius-lg);
-  border: 1px solid var(--border-color);
+  border: 1px solid rgba(74, 48, 32, 0.16);
   box-shadow: var(--shadow-card);
   padding: 32px;
 }
@@ -145,8 +151,8 @@
 }
 
 .service-select-item:hover {
-  border-color: #cbd5e1;
-  background-color: #f8fafc;
+  border-color: var(--border-strong);
+  background-color: var(--bg-raised);
 }
 
 .service-select-item.is-selected {
@@ -164,7 +170,7 @@
   width: 48px;
   height: 48px;
   border-radius: var(--radius-md);
-  background-color: #ffffff;
+  background-color: var(--bg-body);
   color: var(--primary);
   display: flex;
   align-items: center;
@@ -246,10 +252,9 @@
 }
 
 .therapist-select-card.is-selected .therapist-select-avatar {
-  background: var(--primary-gradient);
+  background-color: var(--primary);
   color: #ffffff;
   border-color: var(--primary);
-  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.25);
 }
 
 .therapist-select-name {
@@ -316,19 +321,18 @@
 }
 
 .time-slot-btn.is-selected {
-  background: var(--primary-gradient);
-  border-color: transparent;
+  background-color: var(--primary);
+  border-color: var(--primary);
   color: #ffffff;
-  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.35);
 }
 
 .time-slot-btn.is-disabled {
-  background-color: #f1f5f9;
-  border-color: #e2e8f0;
-  color: #94a3b8;
+  background-color: var(--bg-raised);
+  border-color: var(--border-color);
+  color: var(--text-muted);
   cursor: not-allowed;
   text-decoration: line-through;
-  opacity: 0.7;
+  opacity: 0.65;
 }
 
 /* ================= STEP 4: PAYMENT OPTIONS ================= */
@@ -401,9 +405,12 @@
 .booking-summary {
   position: sticky;
   top: 96px;
-  background-color: var(--bg-card);
+  z-index: 1;
+  background-color: var(--bg-surface-glass);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   border-radius: var(--radius-lg);
-  border: 1px solid var(--border-color);
+  border: 1px solid rgba(74, 48, 32, 0.16);
   box-shadow: var(--shadow-card);
   padding: 28px;
 }

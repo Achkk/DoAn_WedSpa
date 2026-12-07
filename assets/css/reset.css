@@ -7,6 +7,8 @@
 html {
     font-size: 16px;
     scroll-behavior: smooth;
+    background-color: var(--bg-body);
+    scrollbar-gutter: stable;
 }
 
 body {
@@ -33,6 +35,15 @@ button, input, select, textarea {
     font-size: inherit;
     border: none;
     outline: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
 }
 
 button {

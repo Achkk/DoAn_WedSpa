@@ -4,17 +4,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wed-Spa - Đặt Lịch Spa Thư Giãn & Chăm Sóc Sức Khỏe Cao Cấp</title>
+  <title>Wed-Spa — Đặt lịch trị liệu thảo mộc &amp; dưỡng sinh tại Ngọc Hồi</title>
   <meta name="description"
-    content="Trải nghiệm liệu trình massage trị liệu, chăm sóc da chuyên sâu và gội đầu dưỡng sinh tại Wed-Spa với 100% thảo mộc tự nhiên. Đặt lịch online nhanh chóng trong 1 phút.">
-  <meta property="og:title" content="Wed-Spa - Đặt Lịch Spa Thư Giãn & Chăm Sóc Sức Khỏe Cao Cấp">
+    content="Đặt lịch massage đá nóng, chăm sóc da, gội đầu dưỡng sinh thảo mộc và trị liệu cổ vai gáy tại Wed-Spa Ngọc Hồi, Hà Nội. Giữ giờ hẹn trước trong 1 phút.">
+  <meta property="og:title" content="Wed-Spa — Trị liệu thảo mộc &amp; đặt lịch trực tuyến">
   <meta property="og:description"
-    content="Không gian thư giãn 5 sao, tinh dầu hữu cơ thiên nhiên, kỹ thuật viên lành nghề. Đặt lịch dễ dàng, không lo chờ đợi.">
+    content="Không gian trị liệu riêng tư với thảo mộc tự nhiên, chi phí trọn gói minh bạch và đặt lịch trực tuyến tại Ngọc Hồi.">
   <meta property="og:type" content="website">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
     rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -30,27 +30,36 @@
   <header class="header">
     <div class="container header_nav">
       <a href="index.html" class="header_logo">
-        <div class="header_logo-icon"><i class="fa-solid fa-spa"></i></div>
+        <span class="header_logo-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21c4.5-3.5 7-7.8 7-12.5C15.8 8.5 13.4 9.7 12 12c-1.4-2.3-3.8-3.5-7-3.5 0 4.7 2.5 9 7 12.5Z"/>
+            <path d="M12 12V4.5"/>
+          </svg>
+        </span>
         <span>Wed-Spa</span>
       </a>
 
-      <nav class="header_menu">
-        <a href="index.html" class="header_link is-active">Trang Chủ</a>
-        <a href="about.html" class="header_link">Giới Thiệu</a>
-        <a href="services.html" class="header_link">Dịch Vụ</a>
-        <a href="my-bookings.html" class="header_link">Tra Cứu Lịch</a>
-        <a href="contact.html" class="header_link">Liên Hệ</a>
+      <nav class="header_menu" aria-label="Điều hướng chính">
+        <a href="index.html" class="header_link is-active">Trang chủ</a>
+        <a href="about.html" class="header_link">Giới thiệu</a>
+        <a href="services.html" class="header_link">Dịch vụ</a>
+        <a href="my-bookings.html" class="header_link">Tra cứu lịch</a>
+        <a href="contact.html" class="header_link">Liên hệ</a>
       </nav>
 
       <div class="header_actions">
-        <a href="my-bookings.html" class="btn btn--secondary">
-          <i class="fa-regular fa-calendar-check"></i> Tra cứu
-        </a>
-        <a href="booking.html" class="btn btn--primary">
-          <i class="fa-regular fa-calendar-plus"></i> Đặt Lịch Ngay
-        </a>
-        <button class="header_burger" aria-label="Menu điều hướng">
-          <i class="fa-solid fa-bars"></i>
+        <div id="header-user-slot" class="header-user-slot">
+          <button type="button" class="btn btn--ghost btn-sm" id="btn-open-auth-modal" title="Đăng nhập hoặc đăng ký thành viên">
+            <span>Đăng nhập</span>
+          </button>
+        </div>
+        <a href="booking.html" class="btn btn--primary btn-sm">Đặt lịch</a>
+        <button type="button" class="header_burger" aria-label="Mở menu điều hướng">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
         </button>
       </div>
     </div>
@@ -58,539 +67,738 @@
 
   <main>
     <section class="hero">
+      <img
+        src="assets/images/hero-pavilion-engraving.webp"
+        width="1600"
+        height="900"
+        fetchpriority="high"
+        decoding="async"
+        alt=""
+        aria-hidden="true"
+        class="hero_scene-bg">
       <div class="container hero_grid">
         <div class="hero_content">
-          <div class="hero_badge">
-            <i class="fa-solid fa-leaf"></i> Không Gian Spa Chuẩn 5 Sao
-          </div>
-          <h1 class="hero_title">
-            Thanh Lọc Thân Tâm, Phục Hồi <span>Năng Lượng Tự Nhiên</span>
-          </h1>
+          <p class="hero_eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Xã Ngọc Hồi, Hà Nội · 08:30 – 20:30 hằng ngày
+          </p>
+          <h1 class="hero_title">Trị liệu thảo mộc, giữ trọn giờ hẹn riêng tư</h1>
           <p class="hero_desc">
-            Trải nghiệm liệu trình massage trị liệu, chăm sóc da chuyên sâu với 100% tinh dầu hữu cơ. Đặt lịch trước dễ
-            dàng chỉ trong 1 phút, không lo chờ đợi.
+            Liệu trình đá nóng, gội đầu bồ kết và bấm huyệt cổ vai gáy với 100% thảo mộc tự nhiên, giữ phòng trước trực tuyến trong một phút
           </p>
           <div class="hero_actions">
-            <a href="booking.html" class="btn btn--primary btn-lg">
-              <i class="fa-solid fa-calendar-days"></i> Đặt Lịch Trải Nghiệm
-            </a>
-            <a href="services.html" class="btn btn--secondary btn-lg">
-              Khám Phá Dịch Vụ
-            </a>
+            <a href="booking.html" class="btn btn--primary btn-lg">Đặt lịch trải nghiệm</a>
+            <a href="services.html" class="btn btn--secondary btn-lg">Xem 6 liệu trình</a>
           </div>
-          <div class="hero_stats">
-            <div>
-              <div class="hero_stat-num">5,000+</div>
-              <div class="hero_stat-label">Khách Hàng Hài Lòng</div>
-            </div>
-            <div>
-              <div class="hero_stat-num">4.9 <i class="fa-solid fa-star star-gold"></i></div>
-              <div class="hero_stat-label">Đánh Giá Google</div>
-            </div>
-            <div>
-              <div class="hero_stat-num">100%</div>
-              <div class="hero_stat-label">Thảo Mộc Tự Nhiên</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero_img-box">
-          <div class="hero_img hero_img--placeholder">
-            <i class="fa-solid fa-spa"></i>
+          <div class="hero_meta">
+            <span class="hero_meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              Giá trọn gói, không tip bắt buộc
+            </span>
+            <span class="hero_meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <polyline points="12 7 12 12 15.5 14"/>
+              </svg>
+              Đổi hoặc hủy miễn phí trước 2 giờ
+            </span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--bg">
+    <div class="scenic-band scenic-band--cascade">
+      <img
+        src="assets/images/scroll-cascade-engraving.webp"
+        width="1600"
+        height="1050"
+        loading="lazy"
+        decoding="async"
+        alt=""
+        aria-hidden="true"
+        class="scenic-band_bg scenic-band_bg--cascade">
+      <section class="section section--bg">
       <div class="container">
-        <div class="section_header">
-          <span class="section_tag">Dịch Vụ Hàng Đầu</span>
-          <h2 class="section_title">Liệu Trình Được Yêu Thích Nhất</h2>
-          <p class="section_subtitle">Tuyển chọn các gói chăm sóc sức khỏe và phục hồi sắc đẹp tốt nhất tại Wed-Spa.
+        <div class="section_head-row">
+          <div class="section_head-left">
+            <p class="section_eyebrow">Liệu trình nổi bật</p>
+            <h2 class="section_title">Bốn gói chăm sóc được đặt nhiều tại Ngọc Hồi</h2>
+          </div>
+          <a href="services.html" class="link-arrow">
+            Xem tất cả 6 liệu trình
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="services-menu-grid">
+          <article class="treatment-card" data-reveal>
+            <div>
+              <div class="treatment-card_meta">
+                <span class="service-card_category">Massage trị liệu</span>
+                <span class="service-card_duration">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/>
+                    <polyline points="12 7 12 12 15.5 14"/>
+                  </svg>
+                  60 phút
+                </span>
+              </div>
+              <h3 class="treatment-card_title">Massage body đá nóng</h3>
+              <p class="treatment-card_desc">
+                Sử dụng đá bazan núi lửa giữ nhiệt kết hợp tinh dầu giúp đả thông kinh lạc và giảm đau mỏi cơ bắp.
+              </p>
+              <p class="treatment-card_note">Đá bazan núi lửa · Cải thiện giấc ngủ</p>
+            </div>
+            <div class="treatment-card_footer">
+              <span class="treatment-card_price">390.000 ₫</span>
+              <a href="booking.html?serviceId=ser-1" class="btn btn--secondary btn-sm">Đặt ca</a>
+            </div>
+          </article>
+
+          <article class="treatment-card" data-reveal>
+            <div>
+              <div class="treatment-card_meta">
+                <span class="service-card_category">Chăm sóc da</span>
+                <span class="service-card_duration">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/>
+                    <polyline points="12 7 12 12 15.5 14"/>
+                  </svg>
+                  75 phút
+                </span>
+              </div>
+              <h3 class="treatment-card_title">Chăm sóc da mặt chuyên sâu</h3>
+              <p class="treatment-card_desc">
+                Làm sạch dịu nhẹ, thải độc và điện di tinh chất collagen phục hồi màng ẩm tự nhiên cho làn da.
+              </p>
+              <p class="treatment-card_note">Cấp ẩm tầng sâu · Phù hợp da nhạy cảm</p>
+            </div>
+            <div class="treatment-card_footer">
+              <span class="treatment-card_price">450.000 ₫</span>
+              <a href="booking.html?serviceId=ser-2" class="btn btn--secondary btn-sm">Đặt ca</a>
+            </div>
+          </article>
+
+          <article class="treatment-card" data-reveal>
+            <div>
+              <div class="treatment-card_meta">
+                <span class="service-card_category">Dưỡng sinh</span>
+                <span class="service-card_duration">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/>
+                    <polyline points="12 7 12 12 15.5 14"/>
+                  </svg>
+                  60 phút
+                </span>
+              </div>
+              <h3 class="treatment-card_title">Gội đầu dưỡng sinh thảo dược</h3>
+              <p class="treatment-card_desc">
+                Massage bấm huyệt vùng đầu và vai gáy cùng nước bồ kết nấu sả vỏ bưởi giúp thư giãn mắt và ngủ sâu.
+              </p>
+              <p class="treatment-card_note">Canh bồ kết cô đặc · Lưu thông máu não</p>
+            </div>
+            <div class="treatment-card_footer">
+              <span class="treatment-card_price">280.000 ₫</span>
+              <a href="booking.html?serviceId=ser-3" class="btn btn--secondary btn-sm">Đặt ca</a>
+            </div>
+          </article>
+
+          <article class="treatment-card" data-reveal>
+            <div>
+              <div class="treatment-card_meta">
+                <span class="service-card_category">Trị liệu chuyên sâu</span>
+                <span class="service-card_duration">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/>
+                    <polyline points="12 7 12 12 15.5 14"/>
+                  </svg>
+                  45 phút
+                </span>
+              </div>
+              <h3 class="treatment-card_title">Trị liệu cổ vai gáy chuyên biệt</h3>
+              <p class="treatment-card_desc">
+                Giải phóng điểm căng cơ vùng cổ, bả vai và chườm ấm ngải cứu cho người ngồi làm việc nhiều giờ.
+              </p>
+              <p class="treatment-card_note">Đắp ngải cứu ấm · Giảm tê mỏi vai gáy</p>
+            </div>
+            <div class="treatment-card_footer">
+              <span class="treatment-card_price">320.000 ₫</span>
+              <a href="booking.html?serviceId=ser-4" class="btn btn--secondary btn-sm">Đặt ca</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container commitments-split">
+        <div>
+          <p class="section_eyebrow">Tiêu chuẩn phục vụ</p>
+          <h2 class="section_title">Trải nghiệm rõ ràng từ trước khi bước vào phòng</h2>
+          <p class="section_subtitle">
+            Mọi buổi trị liệu tại Wed-Spa đều dùng thảo mộc tự nhiên, giữ phòng riêng theo khung giờ đã hẹn và niêm yết giá trọn gói trên website
           </p>
         </div>
 
-        <div class="services-grid">
-          <div class="card service-card">
-            <div class="service-card_thumb service-card_thumb--placeholder">
-              <i class="fa-solid fa-hot-tub-person"></i>
+        <div class="commitments-grid">
+          <div class="commitment-item" data-reveal>
+            <div class="commitment-head">
+              <span class="commitment-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+                </svg>
+              </span>
+              <h3 class="commitment-title">Thảo mộc và tinh dầu tự nhiên</h3>
             </div>
-            <div class="service-card_body">
-              <span class="service-card_category">Massage Trị Liệu</span>
-              <h3 class="service-card_title">Massage Body Đá Nóng</h3>
-              <p class="service-card_desc">Sử dụng đá bazan núi lửa tự nhiên giúp đả thông kinh lạc, giảm đau nhức xương
-                khớp và giảm stress.</p>
-              <div class="service-card_footer">
-                <div>
-                  <div class="service-card_price">390.000 ₫</div>
-                  <div class="service-card_duration"><i class="fa-regular fa-clock"></i> 60 phút</div>
-                </div>
-                <a href="booking.html" class="btn btn--primary btn-sm">Đặt Ca</a>
-              </div>
-            </div>
+            <p class="commitment-desc">
+              Bồ kết, ngải diệp, sả chanh và tinh dầu hữu cơ dịu nhẹ, phù hợp cả với làn da nhạy cảm.
+            </p>
           </div>
 
-          <div class="card service-card">
-            <div class="service-card_thumb service-card_thumb--placeholder">
-              <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <div class="commitment-item" data-reveal>
+            <div class="commitment-head">
+              <span class="commitment-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <polyline points="16 11 18 13 22 9"/>
+                </svg>
+              </span>
+              <h3 class="commitment-title">Kỹ thuật viên có chứng chỉ</h3>
             </div>
-            <div class="service-card_body">
-              <span class="service-card_category">Chăm Sóc Da</span>
-              <h3 class="service-card_title">Chăm Sóc Da Mặt Chuyên Sâu</h3>
-              <p class="service-card_desc">Liệu trình cấp ẩm đa tầng, thải độc da và điện di tinh chất collagen tái sinh
-                làn da căng bóng.</p>
-              <div class="service-card_footer">
-                <div>
-                  <div class="service-card_price">450.000 ₫</div>
-                  <div class="service-card_duration"><i class="fa-regular fa-clock"></i> 75 phút</div>
-                </div>
-                <a href="booking.html" class="btn btn--primary btn-sm">Đặt Ca</a>
-              </div>
-            </div>
+            <p class="commitment-desc">
+              Chuyên viên được đào tạo y học cổ truyền và bấm huyệt, có từ 3 năm kinh nghiệm trị liệu.
+            </p>
           </div>
 
-          <div class="card service-card">
-            <div class="service-card_thumb service-card_thumb--placeholder">
-              <i class="fa-solid fa-pump-soap"></i>
+          <div class="commitment-item" data-reveal>
+            <div class="commitment-head">
+              <span class="commitment-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 20h18"/>
+                  <path d="M5 20V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v14"/>
+                  <path d="M14 12h.01"/>
+                </svg>
+              </span>
+              <h3 class="commitment-title">Phòng trị liệu tách biệt</h3>
             </div>
-            <div class="service-card_body">
-              <span class="service-card_category">Dưỡng Sinh</span>
-              <h3 class="service-card_title">Gội Đầu Dưỡng Sinh Thảo Dược</h3>
-              <p class="service-card_desc">Massage bấm huyệt vùng đầu, vai gáy kết hợp canh thảo dược bồ kết giúp ngủ
-                sâu giấc và thư giãn mắt.</p>
-              <div class="service-card_footer">
-                <div>
-                  <div class="service-card_price">280.000 ₫</div>
-                  <div class="service-card_duration"><i class="fa-regular fa-clock"></i> 60 phút</div>
-                </div>
-                <a href="booking.html" class="btn btn--primary btn-sm">Đặt Ca</a>
-              </div>
-            </div>
+            <p class="commitment-desc">
+              Phòng đơn và phòng đôi yên tĩnh, chuẩn bị sẵn theo đúng giờ hẹn để bạn không phải chờ.
+            </p>
           </div>
 
-          <div class="card service-card">
-            <div class="service-card_thumb service-card_thumb--placeholder">
-              <i class="fa-solid fa-hand-holding-heart"></i>
+          <div class="commitment-item" data-reveal>
+            <div class="commitment-head">
+              <span class="commitment-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </span>
+              <h3 class="commitment-title">Khử trùng sau mỗi lượt</h3>
             </div>
-            <div class="service-card_body">
-              <span class="service-card_category">Trị Liệu Chuyên Sâu</span>
-              <h3 class="service-card_title">Trị Liệu Cổ Vai Gáy Chuyên Biệt</h3>
-              <p class="service-card_desc">Liệu pháp đặc trị cho dân văn phòng, xua tan căng cứng cơ, đau đầu và tê bì
-                vùng bả vai.</p>
-              <div class="service-card_footer">
-                <div>
-                  <div class="service-card_price">320.000 ₫</div>
-                  <div class="service-card_duration"><i class="fa-regular fa-clock"></i> 45 phút</div>
-                </div>
-                <a href="booking.html" class="btn btn--primary btn-sm">Đặt Ca</a>
-              </div>
-            </div>
+            <p class="commitment-desc">
+              Khăn cotton, đá nóng và dụng cụ trị liệu được giặt hấp tiệt trùng trước khi đón khách mới.
+            </p>
           </div>
         </div>
+      </div>
+    </section>
+    </div>
 
-        <div class="text-center mt-40">
-          <a href="services.html" class="btn btn--secondary">
-            Xem Tất Cả 12+ Dịch Vụ <i class="fa-solid fa-arrow-right"></i>
+    <div class="scenic-band scenic-band--botanical">
+      <img
+        src="assets/images/hero-lotus-engraving.webp"
+        width="1200"
+        height="812"
+        loading="lazy"
+        decoding="async"
+        alt=""
+        aria-hidden="true"
+        class="scenic-band_flora scenic-band_flora--lotus">
+      <img
+        src="assets/images/scroll-eucalyptus-engraving.webp"
+        width="830"
+        height="1265"
+        loading="lazy"
+        decoding="async"
+        alt=""
+        aria-hidden="true"
+        class="scenic-band_flora scenic-band_flora--eucalyptus">
+      <section class="section section--bg">
+        <div class="container">
+          <div class="section_head-row">
+            <div class="section_head-left">
+              <p class="section_eyebrow">Đội ngũ chuyên môn</p>
+            <h2 class="section_title">Kỹ thuật viên trực tiếp trị liệu</h2>
+          </div>
+          <a href="booking.html" class="link-arrow">
+            Chọn chuyên viên khi đặt lịch
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
           </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section_header">
-          <span class="section_tag">Tại Sao Chọn Chúng Tôi</span>
-          <h2 class="section_title">Cam Kết Chất Lượng Chuẩn 5 Sao</h2>
-        </div>
-
-        <div class="features-grid">
-          <div class="card feature-item">
-            <div class="feature-icon"><i class="fa-solid fa-seedling"></i></div>
-            <h3 class="feature-title">100% Thảo Mộc Tự Nhiên</h3>
-            <p class="feature-desc">Toàn bộ tinh dầu và thảo dược đều có nguồn gốc hữu cơ thiên nhiên, an toàn tuyệt đối
-              cho mọi làn da.</p>
-          </div>
-          <div class="card feature-item">
-            <div class="feature-icon"><i class="fa-solid fa-user-nurse"></i></div>
-            <h3 class="feature-title">Chuyên Viên Lành Nghề</h3>
-            <p class="feature-desc">Kỹ thuật viên có chứng chỉ y học cổ truyền, trên 3 năm kinh nghiệm trong ngành trị
-              liệu thẩm mỹ.</p>
-          </div>
-          <div class="card feature-item">
-            <div class="feature-icon"><i class="fa-solid fa-door-closed"></i></div>
-            <h3 class="feature-title">Không Gian Riêng Tư</h3>
-            <p class="feature-desc">Phòng trị liệu riêng biệt, hương thơm tinh dầu dịu nhẹ và âm nhạc thiền định êm ái.
-            </p>
-          </div>
-          <div class="card feature-item">
-            <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
-            <h3 class="feature-title">Khử Trùng Tuyệt Đối</h3>
-            <p class="feature-desc">Khăn trải, dụng cụ và phòng trị liệu luôn được hấp tiệt trùng sau mỗi lượt khách.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section_header">
-          <span class="section_tag">Đội Ngũ Tận Tâm</span>
-          <h2 class="section_title">Kỹ Thuật Viên Lành Nghề & Chu Đáo</h2>
-          <p class="section_subtitle">Các chuyên viên giàu kinh nghiệm, đạt chứng chỉ chuyên môn và luôn tận tâm với
-            từng khách hàng.</p>
         </div>
 
         <div class="therapists-grid">
-          <div class="card therapist-card">
-            <div class="therapist-card_avatar">
-              <i class="fa-solid fa-user-nurse"></i>
+          <article class="therapist-card" data-reveal>
+            <div class="therapist-card_top">
+              <div class="therapist-card_monogram" aria-hidden="true">LA</div>
+              <div>
+                <h3 class="therapist-card_name">Nguyễn Lan Anh</h3>
+                <span class="therapist-card_title">Trị liệu cổ vai gáy</span>
+              </div>
             </div>
-            <h3 class="therapist-card_name">Nguyễn Lan Anh</h3>
-            <span class="therapist-card_title">Trị Liệu Cổ Vai Gáy</span>
             <div class="therapist-card_meta">
-              <span><i class="fa-solid fa-star star-gold"></i> 4.9 (120+ ca)</span>
-              <span>•</span>
+              <span class="therapist-card_rating">
+                <svg class="star-warm" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+                4.90
+              </span>
+              <span>·</span>
               <span>5 năm kinh nghiệm</span>
             </div>
-            <p class="therapist-card_specialty">Bấm huyệt đả thông kinh lạc, trị liệu vùng lưng & cổ vai gáy.</p>
-          </div>
+            <p class="therapist-card_specialty">Bấm huyệt đả thông kinh lạc, trị liệu vùng lưng và cổ vai gáy.</p>
+          </article>
 
-          <div class="card therapist-card">
-            <div class="therapist-card_avatar">
-              <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <article class="therapist-card" data-reveal>
+            <div class="therapist-card_top">
+              <div class="therapist-card_monogram" aria-hidden="true">TT</div>
+              <div>
+                <h3 class="therapist-card_name">Trần Thu Trang</h3>
+                <span class="therapist-card_title">Chăm sóc da mặt</span>
+              </div>
             </div>
-            <h3 class="therapist-card_name">Trần Thu Trang</h3>
-            <span class="therapist-card_title">Chăm Sóc Da (Facial)</span>
             <div class="therapist-card_meta">
-              <span><i class="fa-solid fa-star star-gold"></i> 4.95 (150+ ca)</span>
-              <span>•</span>
+              <span class="therapist-card_rating">
+                <svg class="star-warm" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+                4.95
+              </span>
+              <span>·</span>
               <span>4 năm kinh nghiệm</span>
             </div>
             <p class="therapist-card_specialty">Điện di tinh chất tái sinh da, phục hồi màng ẩm chuyên sâu.</p>
-          </div>
+          </article>
 
-          <div class="card therapist-card">
-            <div class="therapist-card_avatar">
-              <i class="fa-solid fa-spa"></i>
+          <article class="therapist-card" data-reveal>
+            <div class="therapist-card_top">
+              <div class="therapist-card_monogram" aria-hidden="true">MH</div>
+              <div>
+                <h3 class="therapist-card_name">Lê Minh Hạnh</h3>
+                <span class="therapist-card_title">Dưỡng sinh và huyệt đạo</span>
+              </div>
             </div>
-            <h3 class="therapist-card_name">Lê Minh Hạnh</h3>
-            <span class="therapist-card_title">Dưỡng Sinh & Huyệt Đạo</span>
             <div class="therapist-card_meta">
-              <span><i class="fa-solid fa-star star-gold"></i> 4.88 (95+ ca)</span>
-              <span>•</span>
+              <span class="therapist-card_rating">
+                <svg class="star-warm" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+                4.88
+              </span>
+              <span>·</span>
               <span>6 năm kinh nghiệm</span>
             </div>
             <p class="therapist-card_specialty">Gội đầu dưỡng sinh thảo dược, bấm huyệt tiền đình ngủ ngon.</p>
-          </div>
+          </article>
 
-          <div class="card therapist-card">
-            <div class="therapist-card_avatar">
-              <i class="fa-solid fa-hands-holding-circle"></i>
+          <article class="therapist-card" data-reveal>
+            <div class="therapist-card_top">
+              <div class="therapist-card_monogram" aria-hidden="true">NB</div>
+              <div>
+                <h3 class="therapist-card_name">Phạm Ngọc Bích</h3>
+                <span class="therapist-card_title">Massage toàn thân</span>
+              </div>
             </div>
-            <h3 class="therapist-card_name">Phạm Ngọc Bích</h3>
-            <span class="therapist-card_title">Massage Toàn Thân</span>
             <div class="therapist-card_meta">
-              <span><i class="fa-solid fa-star star-gold"></i> 4.92 (110+ ca)</span>
-              <span>•</span>
+              <span class="therapist-card_rating">
+                <svg class="star-warm" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+                4.92
+              </span>
+              <span>·</span>
               <span>3 năm kinh nghiệm</span>
             </div>
             <p class="therapist-card_specialty">Massage đá núi lửa tự nhiên, tinh dầu hương thảo ấm dịu.</p>
-          </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="quy-trinh" class="section section--bg">
+    <section id="quy-trinh" class="section">
       <div class="container">
-        <div class="section_header">
-          <span class="section_tag">Trải Nghiệm Dễ Dàng</span>
-          <h2 class="section_title">Quy Trình Đặt Lịch Trong 4 Bước</h2>
-          <p class="section_subtitle">Tiện lợi, nhanh chóng và không cần tốn thời gian gọi điện chờ đợi.</p>
+        <div class="section_head-row">
+          <div class="section_head-left">
+            <p class="section_eyebrow">Quy trình đặt lịch</p>
+            <h2 class="section_title">Bốn bước giữ phòng trước khi đến</h2>
+          </div>
         </div>
 
-        <div class="steps-grid">
-          <div class="card step-card">
-            <div class="step-number">1</div>
-            <h3>Chọn Dịch Vụ</h3>
-            <p>Lựa chọn liệu trình chăm sóc cơ thể hoặc da mặt phù hợp.</p>
+        <div class="steps-strip" data-reveal>
+          <div class="step-strip-item">
+            <span class="step-strip-num">01</span>
+            <h3 class="step-strip-title">Chọn dịch vụ</h3>
+            <p class="step-strip-desc">Xem rõ thời lượng và giá trọn gói cho từng liệu trình cơ thể hoặc da mặt.</p>
           </div>
-          <div class="card step-card">
-            <div class="step-number">2</div>
-            <h3>Chọn Kỹ Thuật Viên</h3>
-            <p>Tùy chọn chuyên viên bạn ưng ý nhất hoặc để hệ thống sắp xếp.</p>
+          <div class="step-strip-item">
+            <span class="step-strip-num">02</span>
+            <h3 class="step-strip-title">Chọn kỹ thuật viên</h3>
+            <p class="step-strip-desc">Chọn chuyên viên quen tay hoặc để hệ thống sắp xếp người còn trống giờ đó.</p>
           </div>
-          <div class="card step-card">
-            <div class="step-number">3</div>
-            <h3>Chọn Ngày & Giờ</h3>
-            <p>Lựa chọn khung giờ còn trống trong ngày bạn muốn đến.</p>
+          <div class="step-strip-item">
+            <span class="step-strip-num">03</span>
+            <h3 class="step-strip-title">Chọn ngày và giờ</h3>
+            <p class="step-strip-desc">Khung giờ đã có khách đặt được khóa tự động để tránh trùng lịch.</p>
           </div>
-          <div class="card step-card">
-            <div class="step-number">4</div>
-            <h3>Xác Nhận & Thư Giãn</h3>
-            <p>Nhận mã hẹn tức thì và đến spa tận hưởng dịch vụ.</p>
+          <div class="step-strip-item">
+            <span class="step-strip-num">04</span>
+            <h3 class="step-strip-title">Nhận mã hẹn</h3>
+            <p class="step-strip-desc">Lưu mã hẹn để tra cứu, đổi giờ hoặc hủy miễn phí trước giờ bắt đầu 2 tiếng.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="uu-dai" class="container">
-      <div class="promo-banner">
-        <div>
-          <span class="promo-banner_tag"><i class="fa-solid fa-gift"></i> ƯU ĐÃI GIỜ VÀNG HÔM NAY</span>
-          <h2 class="promo-banner_title">Chào Bạn Mới - Giảm 10% Lần Hẹn Đầu Tiên</h2>
-          <p class="promo-banner_desc">
-            Nhập mã voucher dưới đây khi đặt lịch online để được áp dụng giảm giá trực tiếp vào hóa đơn.
-          </p>
-
-          <div class="countdown-box-wrap">
-            <span class="text-sm fw-bold text-muted"><i class="fa-regular fa-clock"></i> Kết thúc sau:</span>
-            <div class="countdown-box">
-              <div class="countdown-num" id="flash-hours">07</div>
-              <div class="countdown-label">Giờ</div>
-            </div>
-            <span>:</span>
-            <div class="countdown-box">
-              <div class="countdown-num" id="flash-minutes">45</div>
-              <div class="countdown-label">Phút</div>
-            </div>
-            <span>:</span>
-            <div class="countdown-box">
-              <div class="countdown-num" id="flash-seconds">30</div>
-              <div class="countdown-label">Giây</div>
-            </div>
-          </div>
-
-          <div class="promo-banner_code">MÃ: SPA10</div>
+    <section id="uu-dai" class="section section--bg">
+      <div class="container">
+        <div class="voucher-banner" data-reveal>
           <div>
-            <a href="booking.html" class="btn btn--primary btn-lg">
-              Đặt Lịch Áp Dụng Ngay <i class="fa-solid fa-arrow-right"></i>
-            </a>
+            <p class="section_eyebrow">Ưu đãi đặt lịch trực tuyến</p>
+            <h2 class="voucher-banner_title">Giảm 10% tổng hóa đơn khi nhập mã SPA10</h2>
+            <p class="voucher-banner_desc">
+              Áp dụng trực tiếp ở bước xác nhận thanh toán khi đặt lịch trên website, không giới hạn gói liệu trình
+            </p>
+            <a href="booking.html" class="btn btn--primary btn-lg">Đặt lịch áp dụng mã</a>
           </div>
-        </div>
-        <div>
-          <div class="promo-banner_placeholder">
-            <i class="fa-solid fa-gift"></i>
+
+          <div class="voucher-pass">
+            <div class="voucher-pass_top">
+              <span>Phiếu ưu đãi trực tuyến</span>
+              <span class="voucher-pass_status">
+                <span class="status-dot" aria-hidden="true"></span>
+                Đang áp dụng
+              </span>
+            </div>
+            <div class="voucher-pass_code-row">
+              <span class="voucher-pass_code">SPA10</span>
+              <span class="voucher-pass_value">-10%</span>
+            </div>
+            <p class="voucher-pass_rule">
+              Giảm 10% tổng hóa đơn cho mọi khách hàng đặt lịch tại cơ sở Ngọc Hồi
+            </p>
+            <button type="button" class="btn btn--secondary btn-sm w-100 copy-btn" id="btn-copy-spa10">
+              <span class="copy-btn_label copy-btn_label--idle">Sao chép mã SPA10</span>
+              <span class="copy-btn_label copy-btn_label--done" aria-hidden="true">Đã sao chép SPA10</span>
+            </button>
           </div>
         </div>
       </div>
     </section>
+    </div>
 
-    <section class="section section--bg">
-      <div class="container">
-        <div class="section_header">
-          <span class="section_tag">Cảm Nhận Thực Tế</span>
-          <h2 class="section_title">Khách Hàng Nói Gì Về Wed-Spa</h2>
+    <div class="scenic-band scenic-band--horizon">
+      <img
+        src="assets/images/scroll-eucalyptus-engraving.webp"
+        width="830"
+        height="1265"
+        loading="lazy"
+        decoding="async"
+        alt=""
+        aria-hidden="true"
+        class="scenic-band_flora scenic-band_flora--eucalyptus-left">
+      <section class="section">
+        <div class="container">
+          <div class="section_head-row">
+            <div class="section_head-left">
+              <p class="section_eyebrow">Cảm nhận thực tế</p>
+            <h2 class="section_title">Phản hồi từ khách hàng đã trải nghiệm</h2>
+          </div>
         </div>
 
         <div class="reviews-grid">
-          <div class="card review-card">
-            <div class="review-card_stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <p class="review-card_text">"Kỹ thuật viên Lan Anh bấm huyệt cổ vai gáy rất êm tay. Mình làm văn phòng ngồi
-              nhiều bị mỏi, làm xong 1 buổi nhẹ nhõm hẳn."</p>
-            <div class="review-card_author">
-              <div class="review-card_avatar review-card_avatar--placeholder">
-                <i class="fa-solid fa-user"></i>
+          <article class="review-card" data-reveal>
+            <div>
+              <div class="review-card_rating">
+                <div class="review-card_stars" aria-label="Đánh giá 5 trên 5 sao">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="review-card_score">5.0</span>
               </div>
+              <p class="review-card_text">
+                “Kỹ thuật viên Lan Anh bấm huyệt cổ vai gáy rất êm tay. Mình làm văn phòng ngồi nhiều bị mỏi, làm xong một buổi nhẹ nhõm hẳn.”
+              </p>
+            </div>
+            <div class="review-card_author">
+              <div class="review-card_monogram" aria-hidden="true">MA</div>
               <div>
                 <div class="review-card_name">Trần Mai Anh</div>
                 <div class="review-card_role">Khách hàng thân thiết</div>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="card review-card">
-            <div class="review-card_stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <p class="review-card_text">"Đặt lịch trên web siêu nhanh, không cần đăng ký tài khoản rườm rà. Đến nơi có
-              sẵn phòng không phải ngồi chờ phút nào!"</p>
-            <div class="review-card_author">
-              <div class="review-card_avatar review-card_avatar--placeholder">
-                <i class="fa-solid fa-user"></i>
+          <article class="review-card" data-reveal>
+            <div>
+              <div class="review-card_rating">
+                <div class="review-card_stars" aria-label="Đánh giá 5 trên 5 sao">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="review-card_score">5.0</span>
               </div>
+              <p class="review-card_text">
+                “Đặt lịch trên web nhanh gọn, không cần đăng ký tài khoản rườm rà. Đến nơi có sẵn phòng không phải ngồi chờ phút nào.”
+              </p>
+            </div>
+            <div class="review-card_author">
+              <div class="review-card_monogram" aria-hidden="true">HN</div>
               <div>
                 <div class="review-card_name">Lê Hoàng Nam</div>
                 <div class="review-card_role">Khách hàng mới</div>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="card review-card">
-            <div class="review-card_stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <p class="review-card_text">"Gói gội đầu dưỡng sinh thơm mùi bồ kết thảo dược tự nhiên, phòng sạch sẽ, nhạc
-              thiền êm ái ngủ quên luôn."</p>
-            <div class="review-card_author">
-              <div class="review-card_avatar review-card_avatar--placeholder">
-                <i class="fa-solid fa-user"></i>
+          <article class="review-card" data-reveal>
+            <div>
+              <div class="review-card_rating">
+                <div class="review-card_stars" aria-label="Đánh giá 5 trên 5 sao">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="review-card_score">5.0</span>
               </div>
+              <p class="review-card_text">
+                “Gội đầu dưỡng sinh thơm mùi bồ kết thảo dược tự nhiên, phòng sạch sẽ, nhạc thiền êm ái dễ ngủ sâu.”
+              </p>
+            </div>
+            <div class="review-card_author">
+              <div class="review-card_monogram" aria-hidden="true">TH</div>
               <div>
                 <div class="review-card_name">Nguyễn Thu Hà</div>
                 <div class="review-card_role">Khách hàng thân thiết</div>
               </div>
             </div>
-          </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- SECTION FAQ ACCORDION -->
-    <section class="section">
-      <div class="container">
-        <div class="section_header">
-          <span class="section_tag">Giải Đáp Thắc Mắc</span>
-          <h2 class="section_title">Câu Hỏi Thường Gặp (FAQ)</h2>
-          <p class="section_subtitle">Những băn khoăn phổ biến nhất của quý khách hàng trước khi đến trải nghiệm dịch
-            vụ.</p>
+    <section class="section section--bg">
+      <div class="container faq-split">
+        <div>
+          <p class="section_eyebrow">Giải đáp thắc mắc</p>
+          <h2 class="section_title">Câu hỏi thường gặp</h2>
+          <p class="section_subtitle">
+            Những thông tin cần biết trước khi đặt lịch và đến trải nghiệm tại Wed-Spa
+          </p>
+          <a href="contact.html" class="link-arrow mt-20">
+            Liên hệ tư vấn trực tiếp
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
         </div>
 
         <div class="faq-grid">
           <div class="faq-item is-open">
-            <button type="button" class="faq-question">
-              <span>Tôi có cần phải đặt lịch hẹn trước khi đến Spa không?</span>
-              <i class="fa-solid fa-chevron-down"></i>
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>Tôi có cần phải đặt lịch hẹn trước khi đến spa không?</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
             </button>
             <div class="faq-answer">
-              Chúng tôi khuyến khích quý khách nên đặt lịch trước tối thiểu 60 phút qua website để lễ tân kịp chuẩn bị
-              phòng trị liệu riêng biệt và phân bổ kỹ thuật viên chuyên trách chu đáo nhất.
+              <div class="faq-answer_inner">
+                <p class="faq-answer_text">
+                  Chúng tôi khuyến khích quý khách đặt lịch trước tối thiểu 60 phút qua website để lễ tân kịp chuẩn bị phòng trị liệu riêng và phân bổ kỹ thuật viên chuyên trách.
+                </p>
+              </div>
             </div>
           </div>
 
           <div class="faq-item">
-            <button type="button" class="faq-question">
+            <button type="button" class="faq-question" aria-expanded="false">
               <span>Nếu có việc bận đột xuất, tôi có thể đổi hoặc hủy lịch hẹn không?</span>
-              <i class="fa-solid fa-chevron-down"></i>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
             </button>
             <div class="faq-answer">
-              Quý khách hoàn toàn có thể tự hủy hoặc đổi lịch hẹn miễn phí trên trang "Tra cứu lịch" trước giờ bắt đầu
-              tối thiểu 2 tiếng mà không phát sinh bất kỳ khoản phí nào.
+              <div class="faq-answer_inner">
+                <p class="faq-answer_text">
+                  Quý khách có thể tự hủy hoặc đổi lịch hẹn miễn phí trên trang Tra cứu lịch trước giờ bắt đầu tối thiểu 2 tiếng mà không phát sinh khoản phí nào.
+                </p>
+              </div>
             </div>
           </div>
 
           <div class="faq-item">
-            <button type="button" class="faq-question">
+            <button type="button" class="faq-question" aria-expanded="false">
               <span>Phụ nữ mang thai có thể sử dụng các liệu trình massage không?</span>
-              <i class="fa-solid fa-chevron-down"></i>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
             </button>
             <div class="faq-answer">
-              Wed-Spa có liệu trình chăm sóc nhẹ nhàng và massage chân phù hợp cho mẹ bầu từ tháng thứ 4 trở đi. Đối với
-              liệu trình đá nóng hoặc đả thông kinh lạc chuyên sâu, chúng tôi khuyến cáo phụ nữ mang thai nên tham khảo
-              ý kiến bác sĩ trước khi sử dụng.
+              <div class="faq-answer_inner">
+                <p class="faq-answer_text">
+                  Wed-Spa có liệu trình chăm sóc nhẹ nhàng và massage chân phù hợp cho mẹ bầu từ tháng thứ 4 trở đi. Với liệu trình đá nóng hoặc đả thông kinh lạc chuyên sâu, vui lòng tham khảo ý kiến bác sĩ trước khi sử dụng.
+                </p>
+              </div>
             </div>
           </div>
 
           <div class="faq-item">
-            <button type="button" class="faq-question">
+            <button type="button" class="faq-question" aria-expanded="false">
               <span>Spa có chỗ đậu xe ô tô và xe máy thuận tiện không?</span>
-              <i class="fa-solid fa-chevron-down"></i>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
             </button>
             <div class="faq-answer">
-              Cơ sở tại Xã Ngọc Hồi - Hà Nội của Wed-Spa đều có bãi đỗ xe máy và ô tô miễn phí ngay trước cửa, có nhân
-              viên bảo vệ hỗ trợ trông giữ và che chắn cẩn thận.
+              <div class="faq-answer_inner">
+                <p class="faq-answer_text">
+                  Cơ sở tại Xã Ngọc Hồi, Hà Nội có bãi đỗ xe máy và ô tô miễn phí ngay trước cửa cùng nhân viên bảo vệ hỗ trợ trông giữ.
+                </p>
+              </div>
             </div>
           </div>
 
           <div class="faq-item">
-            <button type="button" class="faq-question">
+            <button type="button" class="faq-question" aria-expanded="false">
               <span>Giá dịch vụ đã bao gồm tiền tip cho chuyên viên chưa?</span>
-              <i class="fa-solid fa-chevron-down"></i>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
             </button>
             <div class="faq-answer">
-              Mọi chi phí niêm yết trên website đều là giá trọn gói 100%, đã bao gồm khăn ấm, trà dưỡng nhan và bánh
-              điểm tâm thảo mộc. Wed-Spa cam kết KHÔNG áp lực tiền tip bắt buộc đối với khách hàng.
+              <div class="faq-answer_inner">
+                <p class="faq-answer_text">
+                  Mọi chi phí niêm yết trên website đều là giá trọn gói, đã gồm khăn ấm, trà dưỡng nhan và điểm tâm thảo mộc. Wed-Spa không thu hoặc gợi ý tiền tip bắt buộc.
+                </p>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
+    </div>
   </main>
 
   <footer class="footer">
     <div class="container footer_grid">
       <div>
         <div class="header_logo footer_brand">
-          <div class="header_logo-icon"><i class="fa-solid fa-spa"></i></div>
+          <span class="header_logo-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 21c4.5-3.5 7-7.8 7-12.5C15.8 8.5 13.4 9.7 12 12c-1.4-2.3-3.8-3.5-7-3.5 0 4.7 2.5 9 7 12.5Z"/>
+              <path d="M12 12V4.5"/>
+            </svg>
+          </span>
           <span>Wed-Spa</span>
         </div>
         <p class="footer_desc">
-          Nơi tìm lại sự cân bằng cho cơ thể và tâm trí với các liệu trình trị liệu thảo mộc tự nhiên chuẩn mực.
+          Không gian trị liệu thảo mộc tự nhiên và đặt lịch hẹn trực tuyến tại Ngọc Hồi, Hà Nội
         </p>
         <div class="footer_social">
-          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
-          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
         </div>
       </div>
 
       <div>
-        <h4 class="footer_title">Dịch Vụ</h4>
+        <h4 class="footer_title">Dịch vụ</h4>
         <ul class="footer_list">
-          <li><a href="services.html">Massage Body Đá Nóng</a></li>
-          <li><a href="services.html">Chăm Sóc Da Mặt</a></li>
-          <li><a href="services.html">Gội Đầu Dưỡng Sinh</a></li>
-          <li><a href="services.html">Trị Liệu Cổ Vai Gáy</a></li>
+          <li><a href="services.html">Massage body đá nóng</a></li>
+          <li><a href="services.html">Chăm sóc da mặt</a></li>
+          <li><a href="services.html">Gội đầu dưỡng sinh</a></li>
+          <li><a href="services.html">Trị liệu cổ vai gáy</a></li>
         </ul>
       </div>
 
       <div>
-        <h4 class="footer_title">Liên Kết</h4>
+        <h4 class="footer_title">Liên kết</h4>
         <ul class="footer_list">
-          <li><a href="index.html">Trang Chủ</a></li>
-          <li><a href="about.html">Về Chúng Tôi</a></li>
-          <li><a href="services.html">Dịch Vụ & Bảng Giá</a></li>
-          <li><a href="booking.html">Đặt Lịch Hẹn</a></li>
-          <li><a href="my-bookings.html">Tra Cứu Lịch Đã Đặt</a></li>
-          <li><a href="contact.html">Liên Hệ & Chi Nhánh</a></li>
-          <li><a href="admin.html"><i class="fa-solid fa-user-shield text-primary"></i> Quản Trị Viên (Admin)</a></li>
-          <li><a href="privacy.html">Chính Sách Bảo Mật</a></li>
-          <li><a href="terms.html">Điều Khoản Dịch Vụ</a></li>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="about.html">Về chúng tôi</a></li>
+          <li><a href="services.html">Dịch vụ và bảng giá</a></li>
+          <li><a href="booking.html">Đặt lịch hẹn</a></li>
+          <li><a href="my-bookings.html">Tra cứu lịch đã đặt</a></li>
+          <li><a href="contact.html">Liên hệ và chi nhánh</a></li>
+          <li><a href="privacy.html">Chính sách bảo mật</a></li>
+          <li><a href="terms.html">Điều khoản dịch vụ</a></li>
         </ul>
       </div>
 
       <div>
-        <h4 class="footer_title">Thông Tin Liên Hệ</h4>
+        <h4 class="footer_title">Thông tin liên hệ</h4>
         <ul class="footer_list">
           <li class="footer_contact-item">
-            <i class="fa-solid fa-location-dot footer_contact-icon"></i>
-            <span>Xã Ngọc Hồi - Hà Nội</span>
+            <svg class="footer_contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Xã Ngọc Hồi, Hà Nội</span>
           </li>
           <li class="footer_contact-item">
-            <i class="fa-solid fa-phone footer_contact-icon"></i>
-            <span>Hotline: 1900 6868 - 0912 345 678</span>
+            <svg class="footer_contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>Hotline: 1900 6868 · 0912 345 678</span>
           </li>
           <li class="footer_contact-item">
-            <i class="fa-solid fa-clock footer_contact-icon"></i>
-            <span>Giờ mở cửa: 08:30 - 20:30 (T2 - CN)</span>
+            <svg class="footer_contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <polyline points="12 7 12 12 15.5 14"/>
+            </svg>
+            <span>Giờ mở cửa: 08:30 – 20:30 (T2 – CN)</span>
           </li>
         </ul>
       </div>
     </div>
 
-    <div class="footer_bottom">
-      <p>© 2026 Wed-Spa. Đồ Án Web Đặt Lịch Spa Chuyên Nghiệp. Mọi quyền được bảo lưu.</p>
+    <div class="container footer_bottom">
+      <p>© 2026 Wed-Spa · Đồ án Web Đặt Lịch Spa</p>
+      <a href="admin.html" class="footer_bottom-link">Quản trị viên</a>
     </div>
   </footer>
 
   <script src="assets/js/data.js"></script>
   <script src="assets/js/storage.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/home.js"></script>
 </body>
 
 </html>

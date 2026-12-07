@@ -85,6 +85,7 @@ function initMobileMenu() {
 
   const closeMenu = () => {
     menu.classList.remove("is-active");
+    burgerBtn.setAttribute("aria-expanded", "false");
     const icon = burgerBtn.querySelector("i");
     if (icon) icon.className = "fa-solid fa-bars";
   };
@@ -92,6 +93,7 @@ function initMobileMenu() {
   burgerBtn.addEventListener("click", (e) => {
     e.stopPropagation();
     const isActive = menu.classList.toggle("is-active");
+    burgerBtn.setAttribute("aria-expanded", String(isActive));
     const icon = burgerBtn.querySelector("i");
     if (icon) icon.className = isActive ? "fa-solid fa-xmark" : "fa-solid fa-bars";
   });
@@ -185,17 +187,27 @@ function initFloatingWidgets() {
 
 /* ================= FAQ ACCORDION ================= */
 function initFaqAccordion() {
-  document.querySelectorAll(".faq-question").forEach(questionBtn => {
+  const questions = document.querySelectorAll(".faq-question");
+  questions.forEach(questionBtn => {
+    const parentItem = questionBtn.closest(".faq-item");
+    if (parentItem) {
+      questionBtn.setAttribute("aria-expanded", String(parentItem.classList.contains("is-open")));
+    }
+
     questionBtn.addEventListener("click", () => {
-      const parentItem = questionBtn.closest(".faq-item");
       const isCurrentlyOpen = parentItem.classList.contains("is-open");
 
       // Đóng các câu hỏi khác cùng nhóm
-      document.querySelectorAll(".faq-item").forEach(item => item.classList.remove("is-open"));
+      document.querySelectorAll(".faq-item").forEach(item => {
+        item.classList.remove("is-open");
+        const btn = item.querySelector(".faq-question");
+        if (btn) btn.setAttribute("aria-expanded", "false");
+      });
 
       // Đảo trạng thái câu hỏi hiện tại
       if (!isCurrentlyOpen) {
         parentItem.classList.add("is-open");
+        questionBtn.setAttribute("aria-expanded", "true");
       }
     });
   });
@@ -247,23 +259,30 @@ function initAuthUI() {
     const user = StorageService.getCurrentUser();
 
     if (!user) {
-      userSlot.innerHTML = `
-        <button type="button" class="btn btn--secondary btn-sm" id="btn-open-auth-modal" title="Đăng nhập hoặc Đăng ký thành viên">
-          <i class="fa-solid fa-arrow-right-to-bracket"></i> <span>Đăng Nhập / Đăng Ký</span>
-        </button>
-      `;
-      userSlot.querySelector("#btn-open-auth-modal")?.addEventListener("click", () => {
-        openModal("auth-modal");
-      });
+      const existingBtn = userSlot.querySelector("#btn-open-auth-modal");
+      if (!existingBtn) {
+        userSlot.innerHTML = `
+          <button type="button" class="btn btn--ghost btn-sm" id="btn-open-auth-modal" title="Đăng nhập hoặc đăng ký thành viên">
+            <span>Đăng nhập</span>
+          </button>
+        `;
+      }
+      const authBtn = userSlot.querySelector("#btn-open-auth-modal");
+      if (authBtn && !authBtn.dataset.boundAuth) {
+        authBtn.dataset.boundAuth = "1";
+        authBtn.addEventListener("click", () => {
+          openModal("auth-modal");
+        });
+      }
     } else {
       userSlot.innerHTML = `
         <div class="user-profile-menu-wrap">
-          <button type="button" class="btn btn--secondary btn-sm btn-user-profile" id="btn-user-profile-toggle" aria-expanded="false">
+          <button type="button" class="btn btn--ghost btn-sm btn-user-profile" id="btn-user-profile-toggle" aria-expanded="false">
             <i class="${user.role === 'admin' ? 'fa-solid fa-user-shield text-primary' : 'fa-solid fa-circle-user text-primary'}"></i>
             <span class="user-display-name">${Utils.escapeHTML(user.fullName || user.username)}</span>
             <i class="fa-solid fa-chevron-down user-caret"></i>
           </button>
-          <div class="user-dropdown-popover d-none" id="user-dropdown-popover">
+          <div class="user-dropdown-popover" id="user-dropdown-popover">
             <div class="user-popover-header">
               <div class="user-popover-name">${Utils.escapeHTML(user.fullName || user.username)}</div>
               <div class="user-popover-role">${user.role === 'admin' ? 'Quản Trị Viên' : 'Thành Viên Thân Thiết'}</div>
@@ -289,7 +308,8 @@ function initAuthUI() {
 
       btnToggle?.addEventListener("click", (e) => {
         e.stopPropagation();
-        popover?.classList.toggle("d-none");
+        const isOpen = popover?.classList.toggle("is-open");
+        btnToggle.setAttribute("aria-expanded", String(Boolean(isOpen)));
       });
 
       btnLogout?.addEventListener("click", () => {
@@ -300,7 +320,8 @@ function initAuthUI() {
 
       document.addEventListener("click", (e) => {
         if (!userSlot.contains(e.target)) {
-          popover?.classList.add("d-none");
+          popover?.classList.remove("is-open");
+          btnToggle?.setAttribute("aria-expanded", "false");
         }
       });
     }
